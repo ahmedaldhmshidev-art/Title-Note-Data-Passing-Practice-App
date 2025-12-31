@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navGraph_notes_id"
+    app:startDestination="@id/homeFragmentGreet">
+
+    <fragment
+        android:id="@+id/homeFragmentGreet"
+        android:name="com.example.smartnotespassdata.HomeFragmentGreet"
+        android:label="Greet"
+        tools:layout="@layout/fragment_home_greet"
+
+        >
+        <action
+            android:id="@+id/action_homeFragmentGreet_to_notesFragmentView"
+            app:destination="@id/notesFragmentView" />
+    </fragment>
+    <fragment
+        android:id="@+id/notesFragmentView"
+        android:name="com.example.smartnotespassdata.NotesFragmentView"
+        android:label="Notes Title"
+        tools:layout="@layout/fragment_notes_view" >
+        <action
+            android:id="@+id/action_notesFragmentView_to_addEditNoteFragment"
+            app:destination="@id/addEditNoteFragment" />
+    </fragment>
+    <dialog
+        android:id="@+id/addEditNoteFragment"
+        android:name="com.example.smartnotespassdata.AddEditNoteFragment"
+        android:label="fragment_add_edit_note"
+        tools:layout="@layout/fragment_add_edit_note" />
+</navigation>

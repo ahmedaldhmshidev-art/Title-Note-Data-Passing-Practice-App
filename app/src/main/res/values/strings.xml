@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">SmartNotesPassData</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello on app pass data</string>
+    <string name="btn_add">ADD</string>
+    <string name="btn_show_note">SHOW TITLE NOTES</string>
+    <string name="tv_title_note">TITLE NOTE</string>
+
+</resources>
